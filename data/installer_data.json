@@ -3,6 +3,7 @@
         {
             "name": "Fedora Asahi Remix 45 with KDE Plasma",
             "default_os_name": "Fedora Linux with KDE Plasma",
+            "id": "kde",
             "boot_object": "m1n1.bin",
             "next_object": "m1n1/boot.bin",
             "package": "https://asahilinux-fedora.b-cdn.net/os/fedora-45-kde-202611011600.zip",
@@ -46,6 +47,7 @@
         {
             "name": "Fedora Asahi Remix 45 with GNOME",
             "default_os_name": "Fedora Linux with GNOME",
+            "id": "gnome",
             "boot_object": "m1n1.bin",
             "next_object": "m1n1/boot.bin",
             "package": "https://asahilinux-fedora.b-cdn.net/os/fedora-45-gnome-202611011600.zip",
@@ -89,6 +91,7 @@
         {
             "name": "Fedora Asahi Remix 45 Server",
             "default_os_name": "Fedora Linux Server",
+            "id": "server",
             "boot_object": "m1n1.bin",
             "next_object": "m1n1/boot.bin",
             "package": "https://asahilinux-fedora.b-cdn.net/os/fedora-45-server-202611011600.zip",
@@ -129,6 +132,7 @@
         {
             "name": "Fedora Asahi Remix 45 Minimal",
             "default_os_name": "Fedora Linux Minimal",
+            "id": "minimal",
             "boot_object": "m1n1.bin",
             "next_object": "m1n1/boot.bin",
             "package": "https://asahilinux-fedora.b-cdn.net/os/fedora-45-minimal-202611011600.zip",
@@ -169,6 +173,7 @@
         {
             "name": "UEFI environment only (m1n1 + U-Boot + ESP)",
             "default_os_name": "UEFI boot",
+            "id": "uefi",
             "boot_object": "m1n1.bin",
             "next_object": "m1n1/boot.bin",
             "package": "uefi-only-20261002-asahi-7.1.13-2.zip",
@@ -220,5 +225,77 @@
             "external_boot": true,
             "partitions": []
         }
-    ]
+    ],
+    "gui_data": {
+        "brand": {
+            "name": "Asahi Linux",
+            "logo": "assets/asahi-logo-darkbg.svg",
+            "mark": "assets/asahi-logomark.svg",
+            "distribution": "Fedora Asahi Remix",
+            "defaultName": "Asahi",
+            "system": "Fedora Asahi Remix 45"
+        },
+        "theme": {
+            "accent": "#a33d58",
+            "accentHover": "#842b43",
+            "accentSoft": "#f6edf0",
+            "accentText": "#78334b",
+            "text": "#25262b",
+            "muted": "#64636c",
+            "line": "#e7e5e9",
+            "surface": "#fdfdfe",
+            "background": "#eeedf3",
+            "panel": "#303238",
+            "footer": "#f9f8fb",
+            "welcomeFooter": "#eeedf2",
+            "field": "#ffffff",
+            "hover": "#f5f2f6",
+            "unavailable": "#d9d8df"
+        },
+        "about": {
+            "projectWebsite": "https://asahilinux.org/",
+            "gettingStarted": "https://docs.fedoraproject.org/en-US/fedora-asahi-remix/"
+        },
+        "credits": [
+            {
+            "name": "Asahi Linux",
+            "author": "soundflora*, Hector Martin",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+            }
+        ],
+        "editions": [
+            {
+                "id": "kde",
+                "label": "KDE Plasma",
+                "description": "edition.kde",
+                "image": "assets/kde-plasma.png"
+            },
+            {
+                "id": "gnome",
+                "label": "GNOME",
+                "description": "edition.gnome",
+                "image": "assets/gnome.png"
+            },
+            {
+                "id": "server",
+                "labelKey": "edition.server",
+                "description": "edition.serverBody",
+                "empty": "edition.noDesktop"
+            },
+            {
+                "id": "minimal",
+                "labelKey": "edition.minimal",
+                "description": "edition.minimalBody",
+                "empty": "edition.noDesktop"
+            },
+            {
+                "id": "uefi",
+                "labelKey": "edition.uefi",
+                "description": "edition.uefiBody",
+                "empty": "edition.bootOnly",
+                "systemKey": "edition.bootSystem"
+            }
+        ]
+    }
 }
